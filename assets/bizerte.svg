@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="264" viewBox="0 0 1040 264" role="img" aria-labelledby="title description">
+  <title id="title">Mohamed Dridi</title>
+  <desc id="description">Business Intelligence Student and Full-Stack Developer. An abstract blue chart rises over layers of data.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2=".3">
+      <stop stop-color="#08182e"/><stop offset=".58" stop-color="#0b2549"/><stop offset="1" stop-color="#103774"/>
+    </linearGradient>
+    <linearGradient id="plane" x1="0" y1="0" x2=".72" y2="1">
+      <stop stop-color="#7cdcff" stop-opacity=".44"/><stop offset="1" stop-color="#2776ff" stop-opacity=".13"/>
+    </linearGradient>
+    <linearGradient id="bars" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#46baff"/><stop offset="1" stop-color="#1465f4" stop-opacity=".32"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#337dff"/><stop offset="1" stop-color="#85f2ff"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.3" fill="#93cfff" opacity=".32"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1040" height="264" rx="22"/></clipPath>
+    <path id="tile" d="M645 150 811 93Q818 90 826 93L992 150Q1001 154 992 158L826 216Q818 219 811 216L645 158Q636 154 645 150Z"/>
+    <g id="dot"><circle r="8" fill="#123976" stroke="#adfaff" stroke-width="3.5"/><circle r="3" fill="#fff"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1040" height="264" fill="url(#night)"/>
+    <rect x="552" width="500" height="264" fill="url(#grid)"/>
+    <g fill="url(#plane)" stroke="url(#edge)" stroke-width="1.7">
+      <use href="#tile" y="32" opacity=".31"/>
+      <use href="#tile" y="16" opacity=".52"/>
+      <use href="#tile" opacity=".95"/>
+    </g>
+    <g fill="url(#bars)">
+      <path d="M705 126h24v36l-12 4-12-4zM758 92h24v70l-12 4-12-4zM811 111h24v51l-12 4-12-4zM864 61h24v101l-12 4-12-4zM917 40h24v122l-12 4-12-4z"/>
+      <path d="M717 126h12v36l-12 4zM770 92h12v70l-12 4zM823 111h12v51l-12 4zM876 61h12v101l-12 4zM929 40h12v122l-12 4z" fill="#004bb8" opacity=".5"/>
+    </g>
+    <path d="M717 126 770 92 823 111 876 61 929 40" fill="none" stroke="#9bf6ff" stroke-width="4" stroke-linejoin="round"/>
+    <use href="#dot" x="717" y="126"/><use href="#dot" x="770" y="92"/><use href="#dot" x="823" y="111"/><use href="#dot" x="876" y="61"/><use href="#dot" x="929" y="40"/>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <text x="46" y="102" font-size="72" letter-spacing="-2.5" font-weight="700" fill="#ffffff">Mohamed Dridi</text>
+      <text x="50" y="162" font-size="36" font-weight="500" fill="#b2dcff">Business Intelligence Student</text>
+      <text x="50" y="209" font-size="36" font-weight="500" fill="#b2dcff">&amp; Full-Stack Developer</text>
+    </g>
+  </g>
+</svg>
